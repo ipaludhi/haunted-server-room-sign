@@ -1,0 +1,10 @@
+kit/
+kit.tar.gz
+leaderboard.json
+NEXT_TURN_SUBMIT.md
+proxy-tournament.py
+proxy-tournament.out
+proxy-tournament2.out
+proxy-tournament.log
+*.log
+__pycache__/
